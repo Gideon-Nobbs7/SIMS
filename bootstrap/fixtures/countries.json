@@ -1,0 +1,330 @@
+[
+    {
+      "model": "bootstrap.nationality",
+      "pk": 1,
+      "fields": {
+        "country": "Afghanistan",
+        "nationality": "Afghan"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 2,
+      "fields": {
+        "country": "Albania",
+        "nationality": "Albanian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 3,
+      "fields": {
+        "country": "Algeria",
+        "nationality": "Algerian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 4,
+      "fields": {
+        "country": "Argentina",
+        "nationality": "Argentinian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 5,
+      "fields": {
+        "country": "Australia",
+        "nationality": "Australian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 6,
+      "fields": {
+        "country": "Austria",
+        "nationality": "Austrian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 7,
+      "fields": {
+        "country": "Bangladesh",
+        "nationality": "Bangladeshi"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 8,
+      "fields": {
+        "country": "Belgium",
+        "nationality": "Belgian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 9,
+      "fields": {
+        "country": "Brazil",
+        "nationality": "Brazilian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 10,
+      "fields": {
+        "country": "Canada",
+        "nationality": "Canadian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 11,
+      "fields": {
+        "country": "China",
+        "nationality": "Chinese"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 12,
+      "fields": {
+        "country": "Denmark",
+        "nationality": "Danish"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 13,
+      "fields": {
+        "country": "Egypt",
+        "nationality": "Egyptian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 14,
+      "fields": {
+        "country": "France",
+        "nationality": "French"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 15,
+      "fields": {
+        "country": "Germany",
+        "nationality": "German"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 16,
+      "fields": {
+        "country": "Ghana",
+        "nationality": "Ghanaian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 17,
+      "fields": {
+        "country": "India",
+        "nationality": "Indian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 18,
+      "fields": {
+        "country": "Indonesia",
+        "nationality": "Indonesian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 19,
+      "fields": {
+        "country": "Italy",
+        "nationality": "Italian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 20,
+      "fields": {
+        "country": "Japan",
+        "nationality": "Japanese"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 21,
+      "fields": {
+        "country": "Kenya",
+        "nationality": "Kenyan"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 22,
+      "fields": {
+        "country": "Mexico",
+        "nationality": "Mexican"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 23,
+      "fields": {
+        "country": "Netherlands",
+        "nationality": "Dutch"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 24,
+      "fields": {
+        "country": "Nigeria",
+        "nationality": "Nigerian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 25,
+      "fields": {
+        "country": "Norway",
+        "nationality": "Norwegian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 26,
+      "fields": {
+        "country": "Pakistan",
+        "nationality": "Pakistani"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 27,
+      "fields": {
+        "country": "Russia",
+        "nationality": "Russian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 28,
+      "fields": {
+        "country": "Saudi Arabia",
+        "nationality": "Saudi"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 29,
+      "fields": {
+        "country": "South Africa",
+        "nationality": "South African"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 30,
+      "fields": {
+        "country": "South Korea",
+        "nationality": "South Korean"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 31,
+      "fields": {
+        "country": "Spain",
+        "nationality": "Spanish"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 32,
+      "fields": {
+        "country": "Sweden",
+        "nationality": "Swedish"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 33,
+      "fields": {
+        "country": "Switzerland",
+        "nationality": "Swiss"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 34,
+      "fields": {
+        "country": "Thailand",
+        "nationality": "Thai"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 35,
+      "fields": {
+        "country": "Turkey",
+        "nationality": "Turkish"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 36,
+      "fields": {
+        "country": "Uganda",
+        "nationality": "Ugandan"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 37,
+      "fields": {
+        "country": "Ukraine",
+        "nationality": "Ukrainian"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 38,
+      "fields": {
+        "country": "United Kingdom",
+        "nationality": "British"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 39,
+      "fields": {
+        "country": "United States",
+        "nationality": "American"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 40,
+      "fields": {
+        "country": "Vietnam",
+        "nationality": "Vietnamese"
+      }
+    },
+    {
+      "model": "bootstrap.nationality",
+      "pk": 41,
+      "fields": {
+        "country": "Zimbabwe",
+        "nationality": "Zimbabwean"
+      }
+    }
+  ]

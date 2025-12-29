@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment {{ status_title }}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #ffffff;
+            padding: 40px 20px;
+            color: #262626;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .status-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 24px;
+        }
+
+        .success {
+            color: #52c41a;
+        }
+
+        .error {
+            color: #ff4d4f;
+        }
+
+        .warning {
+            color: #faad14;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #595959;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 32px;
+        }
+
+        .info-table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .info-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .info-label {
+            font-weight: 500;
+            color: #8c8c8c;
+            width: 40%;
+        }
+
+        .info-value {
+            font-weight: 500;
+            color: #262626;
+            text-align: right;
+        }
+
+        .amount {
+            font-size: 24px;
+            color: #52c41a;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #f0f0f0;
+            color: #8c8c8c;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 16px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .info-table td {
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-icon">
+            {% if payment_status == 'Completed' %}
+                <svg class="success" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3">
+                    <circle cx="32" cy="32" r="28"/>
+                    <path d="M 20 32 L 28 40 L 44 24" stroke-linecap="round"/>
+                </svg>
+            {% elif payment_status == 'Failed' or payment_status == 'Invalid' %}
+                <svg class="error" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3">
+                    <circle cx="32" cy="32" r="28"/>
+                    <path d="M 22 22 L 42 42 M 42 22 L 22 42" stroke-linecap="round"/>
+                </svg>
+            {% else %}
+                <svg class="warning" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3">
+                    <circle cx="32" cy="32" r="28"/>
+                    <path d="M 32 20 L 32 36 M 32 44 L 32 46" stroke-linecap="round"/>
+                </svg>
+            {% endif %}
+        </div>
+
+        <h1>{{ status_title }}</h1>
+        <p class="subtitle">{{ status_message }}</p>
+
+        <table class="info-table">
+            {% if amount %}
+            <tr>
+                <td class="info-label">Amount</td>
+                <td class="info-value amount">UGX {{ amount }}</td>
+            </tr>
+            {% endif %}
+
+            <tr>
+                <td class="info-label">Status</td>
+                <td class="info-value">{{ payment_status }}</td>
+            </tr>
+
+            {% if reference %}
+            <tr>
+                <td class="info-label">Reference</td>
+                <td class="info-value">{{ reference }}</td>
+            </tr>
+            {% endif %}
+        </table>
+
+        <div class="footer">
+            {% if payment_status == 'Completed' %}
+                Payment processed successfully. You may close this window.
+            {% else %}
+                For assistance, please contact support.
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
